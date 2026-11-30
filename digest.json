@@ -1,45 +1,45 @@
 {
-  "digest": "早上好 ☀️ 今天是 2026-11-28。以下是为你汇总的早报内容。",
+  "digest": "早上好 ☀️ 今天是 2026-11-30。以下是为你汇总的早报内容。",
   "items": [
     {
-      "title": "人形机器人开发者集合！众擎开放大小脑，10亿产业级生态支持计划也来了",
+      "title": "3年20倍，自动驾驶卡车开始收「复利」",
       "source": "量子位",
-      "url": "https://www.qbitai.com/2026/11/513352.html",
-      "summary": "一支团队在真机上验证的成果，可以成为下一支团队继续开发的起点。",
-      "tag": "推荐",
-      "reason": ""
+      "url": "https://www.qbitai.com/2026/11/513789.html",
+      "summary": "原生货运物理AI",
+      "tag": "重点",
+      "reason": "命中兴趣：AI"
     },
     {
-      "title": "全国首批首家！商汤大装置获Token工厂智算能力最高评级",
+      "title": "o1之父劝优秀学生抓紧辍学，“等毕业再来搞AI就晚了！”",
       "source": "量子位",
-      "url": "https://www.qbitai.com/2026/11/513346.html",
-      "summary": "商汤大装置Token工厂获得中国信通院Token工厂智算能力评估“全栈服务型·领先级”评级认证",
-      "tag": "推荐",
-      "reason": ""
+      "url": "https://www.qbitai.com/2026/11/513767.html",
+      "summary": "辍学并加入AI实验室",
+      "tag": "重点",
+      "reason": "命中兴趣：AI"
     },
     {
-      "title": "韦东奕再获大奖！攻克近140年数学难题，获两位院士共同提名",
+      "title": "无需Agent！Manifold AI流形空间登顶RoboDojo主榜，物理AI开始创造生产力",
       "source": "量子位",
-      "url": "https://www.qbitai.com/2026/11/513320.html",
-      "summary": "淡泊名利，实至名归🎉",
-      "tag": "推荐",
-      "reason": ""
+      "url": "https://www.qbitai.com/2026/11/513753.html",
+      "summary": "",
+      "tag": "重点",
+      "reason": "命中兴趣：AI"
     },
     {
-      "title": "DeepSeek APP突然更新账单，网友：要收费了？",
+      "title": "腾讯AI赛马：WorkBuddy已立",
       "source": "量子位",
-      "url": "https://www.qbitai.com/2026/11/513305.html",
-      "summary": "网页App双端亮出聊天账单",
-      "tag": "推荐",
-      "reason": ""
+      "url": "https://www.qbitai.com/2026/11/513721.html",
+      "summary": "",
+      "tag": "重点",
+      "reason": "命中兴趣：AI"
     },
     {
-      "title": "刚刚，首个带跨任务空间记忆的原生基模开源！机器人端侧就能跑",
+      "title": "“AI股神”167页内部信曝光：A社之外，皆为输家",
       "source": "量子位",
-      "url": "https://www.qbitai.com/2026/11/513227.html",
-      "summary": "地图能随时修，记忆能跨任务用",
-      "tag": "推荐",
-      "reason": ""
+      "url": "https://www.qbitai.com/2026/11/513695.html",
+      "summary": "",
+      "tag": "重点",
+      "reason": "命中兴趣：AI"
     },
     {
       "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
