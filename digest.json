@@ -1,45 +1,69 @@
 {
-  "digest": "早上好 ☀️ 今天是 2026-11-30。以下是为你汇总的早报内容。",
+  "digest": "早上好 ☀️ 今天是 2026-12-01。以下是为你汇总的早报内容。",
   "items": [
     {
-      "title": "3年20倍，自动驾驶卡车开始收「复利」",
+      "title": "阶跃发布全新旗舰Step 5，1T以下全球第一！5块钱直出《饥饿游戏》宣传片",
       "source": "量子位",
-      "url": "https://www.qbitai.com/2026/11/513789.html",
-      "summary": "原生货运物理AI",
+      "url": "https://www.qbitai.com/2026/12/514193.html",
+      "summary": "用更少的Token，兑现更强的智能。",
+      "tag": "推荐",
+      "reason": ""
+    },
+    {
+      "title": "把GPT-6.2级视觉能力塞进0.5B模型！百度开源新作卷疯了",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/514133.html",
+      "summary": "梗图、论文、CAD工程图全能重绘，还能拆开改",
+      "tag": "推荐",
+      "reason": ""
+    },
+    {
+      "title": "GitHub万星开发者批量入驻，B站加码亿级流量扶持AI开发者",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/514127.html",
+      "summary": "12 月 1 日，哔哩哔哩宣布推出AI开源先锋计划",
       "tag": "重点",
       "reason": "命中兴趣：AI"
     },
     {
-      "title": "o1之父劝优秀学生抓紧辍学，“等毕业再来搞AI就晚了！”",
+      "title": "密码学突发大地震！Claude内部模型连发4篇论文，385个定理全部通过Lean验证",
       "source": "量子位",
-      "url": "https://www.qbitai.com/2026/11/513767.html",
-      "summary": "辍学并加入AI实验室",
+      "url": "https://www.qbitai.com/2026/12/514115.html",
+      "summary": "直接瞄准“后量子密码”，并非传闻中的RSA/ECC问题",
+      "tag": "重点",
+      "reason": "命中兴趣：量子"
+    },
+    {
+      "title": "让物理AI走进车间，亿脑万象工业大模型在联合国全球首发",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/514071.html",
+      "summary": "当大模型开始理解材料、结构与工艺，制造业下一幕正在开场",
       "tag": "重点",
       "reason": "命中兴趣：AI"
     },
     {
-      "title": "无需Agent！Manifold AI流形空间登顶RoboDojo主榜，物理AI开始创造生产力",
-      "source": "量子位",
-      "url": "https://www.qbitai.com/2026/11/513753.html",
-      "summary": "",
+      "title": "Netomi unlocks the agentic web for the enterprise",
+      "source": "OpenAI",
+      "url": "https://openai.com/business/customer-stories/netomi-2026",
+      "summary": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
       "tag": "重点",
       "reason": "命中兴趣：AI"
     },
     {
-      "title": "腾讯AI赛马：WorkBuddy已立",
-      "source": "量子位",
-      "url": "https://www.qbitai.com/2026/11/513721.html",
-      "summary": "",
+      "title": "People must remain in control of the future",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+      "summary": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
       "tag": "重点",
       "reason": "命中兴趣：AI"
     },
     {
-      "title": "“AI股神”167页内部信曝光：A社之外，皆为输家",
-      "source": "量子位",
-      "url": "https://www.qbitai.com/2026/11/513695.html",
-      "summary": "",
-      "tag": "重点",
-      "reason": "命中兴趣：AI"
+      "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
+      "source": "OpenAI",
+      "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
+      "summary": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.",
+      "tag": "推荐",
+      "reason": ""
     },
     {
       "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
@@ -54,30 +78,6 @@
       "source": "OpenAI",
       "url": "https://openai.com/index/searching-for-distant-planets-with-astra",
       "summary": "See how two amateur astronomers used Codex and Astra to find potential exoplanets in public data from NASA’s Kepler and TESS space telescopes.",
-      "tag": "推荐",
-      "reason": ""
-    },
-    {
-      "title": "How Intentful uses dots to make more time for growth",
-      "source": "OpenAI",
-      "url": "https://openai.com/business/customer-stories/intentful-dots",
-      "summary": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
-      "tag": "推荐",
-      "reason": ""
-    },
-    {
-      "title": "How iFood scales coding agents across 15,000 repositories",
-      "source": "OpenAI",
-      "url": "https://openai.com/business/customer-stories/ifood",
-      "summary": "",
-      "tag": "推荐",
-      "reason": ""
-    },
-    {
-      "title": "Clay helps sales teams win with Codex and ChatGPT",
-      "source": "OpenAI",
-      "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
-      "summary": "ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning.",
       "tag": "推荐",
       "reason": ""
     }
