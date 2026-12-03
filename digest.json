@@ -1,83 +1,83 @@
 {
-  "digest": "早上好 ☀️ 今天是 2026-12-03。以下是为你汇总的早报内容。",
+  "digest": "早上好 ☀️ 今天是 2026-12-04。以下是为你汇总的早报内容。",
   "items": [
     {
-      "title": "刚刚，「云计算一哥」首个开源大模型发布！有美版DeepSeek那味儿了",
+      "title": "对标200亿美元独角兽Mercor，高阶数据被中国玩家做成了“10倍增长”",
       "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/514404.html",
-      "summary": "万亿参数，2200 Token/s",
-      "tag": "推荐",
-      "reason": ""
-    },
-    {
-      "title": "OmAI联汇再获资本青睐完成新一轮融资，加速领跑物理AI基础模型",
-      "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/514400.html",
-      "summary": "OmAI 联汇正以端侧原生多模态基础模型，推动人工智能在真实物理世界的规模化落地",
-      "tag": "重点",
-      "reason": "命中兴趣：人工智能, AI"
-    },
-    {
-      "title": "倒计时7天！一年一度的AI年度大戏，不要错过！",
-      "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/514391.html",
-      "summary": "12月9日，锁定MEET2027智能未来大会",
+      "url": "https://www.qbitai.com/2026/12/514545.html",
+      "summary": "AI数据行业的游戏规则变了",
       "tag": "重点",
       "reason": "命中兴趣：AI"
     },
     {
-      "title": "蔚来盈利不再是新闻，但这季度投资长鑫多赚了8.4亿",
+      "title": "魏牌三车齐发！首款纯电旗舰开启预订，混合固液电池5分钟补能260km",
       "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/514369.html",
-      "summary": "李斌：蔚来在国内还有翻倍空间",
+      "url": "https://www.qbitai.com/2026/12/514540.html",
+      "summary": "魏牌迈向全动力布局",
       "tag": "推荐",
       "reason": ""
     },
     {
-      "title": "黄仁勋缺席GTC，英伟达照样放开源大招：旗舰开源模型更新，主攻Coding和Agent",
+      "title": "上海创智学院：一群学生，从零训出千亿级开源基模",
       "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/514331.html",
-      "summary": "明年要把72颗Rubin送进太空",
+      "url": "https://www.qbitai.com/2026/12/514531.html",
+      "summary": "跻身300B量级第一梯队",
       "tag": "推荐",
       "reason": ""
     },
     {
-      "title": "Bringing dots to more people in ChatGPT",
-      "source": "OpenAI",
-      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
-      "summary": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work…",
+      "title": "太初元碁与北航杭研院共建异构智能计算联合实验室",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/514527.html",
+      "summary": "异构智能计算联合实验室在浙江杭州正式揭牌",
       "tag": "推荐",
       "reason": ""
     },
     {
-      "title": "OpenAI and AWS expand partnership at re:Invent",
-      "source": "OpenAI",
-      "url": "https://openai.com/index/openai-aws-reinvent-2026",
-      "summary": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
+      "title": "刚刚，马斯克AI拿“FSD”直播打《暗黑4》，自动驾驶变自动代打！",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/514522.html",
+      "summary": "人类不在，AI先替老马小播（ber）一会儿～",
       "tag": "重点",
       "reason": "命中兴趣：AI"
     },
     {
-      "title": "Netomi unlocks the agentic web for the enterprise",
+      "title": "How we measure alignment",
       "source": "OpenAI",
-      "url": "https://openai.com/business/customer-stories/netomi-2026",
-      "summary": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
+      "url": "https://openai.com/index/how-we-measure-alignment",
+      "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and whe…",
+      "tag": "推荐",
+      "reason": ""
+    },
+    {
+      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+      "source": "OpenAI",
+      "url": "https://openai.com/business/customer-stories/intuit",
+      "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
       "tag": "重点",
       "reason": "命中兴趣：AI"
     },
     {
-      "title": "People must remain in control of the future",
+      "title": "Pillsbury is rethinking access to its collective legal knowledge",
       "source": "OpenAI",
-      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
-      "summary": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
+      "url": "https://openai.com/business/customer-stories/pillsbury",
+      "summary": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
       "tag": "重点",
       "reason": "命中兴趣：AI"
     },
     {
-      "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
+      "title": "The demand for frontier intelligence",
       "source": "OpenAI",
-      "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
-      "summary": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.",
+      "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+      "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
+      "tag": "重点",
+      "reason": "命中兴趣：AI"
+    },
+    {
+      "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+      "source": "OpenAI",
+      "url": "https://openai.com/business/customer-stories/leave-a-nest",
+      "summary": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
       "tag": "推荐",
       "reason": ""
     }
