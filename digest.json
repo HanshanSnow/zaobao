@@ -1,45 +1,53 @@
 {
-  "digest": "早上好 ☀️ 今天是 2026-12-05。以下是为你汇总的早报内容。",
+  "digest": "早上好 ☀️ 今天是 2026-12-06。以下是为你汇总的早报内容。",
   "items": [
     {
-      "title": "奥特曼马斯克握手言和！Grok Build重获全系GPT-6",
+      "title": "DeepSeek爆改成循环Transformer！4张GPU就能循环8轮",
       "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/515018.html",
-      "summary": "",
+      "url": "https://www.qbitai.com/2026/12/515552.html",
+      "summary": "循环放进编码器，真的更有用吗？",
       "tag": "推荐",
       "reason": ""
     },
     {
-      "title": "豆包工作AI同事来了！进通讯录、走审批，团队共用的领先形态长这样",
+      "title": "Claude预训练loss曲线公开！烧掉的算力远低预期",
       "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/514978.html",
-      "summary": "全组共用一个AI同事，超丝滑！",
+      "url": "https://www.qbitai.com/2026/12/515539.html",
+      "summary": "Anthropic公开历代Claude训练底牌",
+      "tag": "推荐",
+      "reason": ""
+    },
+    {
+      "title": "上世纪国产Agent论文火了！满篇当今AI热词，武汉理工出品",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/515519.html",
+      "summary": "1999年，Agent就得有记忆了",
       "tag": "重点",
       "reason": "命中兴趣：AI"
     },
     {
-      "title": "SuperLink 2026|千位一线投资人齐聚北京，链接创投生态新机遇",
+      "title": "刚刚，OpenAI宣称证伪四维光滑庞加莱猜想！",
       "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/514970.html",
-      "summary": "12月2-3日，由清科控股（01945.HK）、投资界主办的SuperLink 2026在北京举行",
+      "url": "https://www.qbitai.com/2026/12/515507.html",
+      "summary": "两条技术路线，寻找四维空间的反例",
+      "tag": "重点",
+      "reason": "命中兴趣：AI"
+    },
+    {
+      "title": "刚刚，奥数金牌正式进入15B模型时代！国产开源，手机就能跑",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/515458.html",
+      "summary": "MiniCPM5-15B-A2.5B，了解一下~",
       "tag": "推荐",
       "reason": ""
     },
     {
-      "title": "面壁智能周树峰：密度定律推动智能从云端走向端侧",
-      "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/514935.html",
-      "summary": "2026企业家博鳌论坛系列活动在海南博鳌举行",
-      "tag": "推荐",
-      "reason": ""
-    },
-    {
-      "title": "开源中国D轮融资完成 穿越周期筑牢开发者底座",
-      "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/514932.html",
-      "summary": "近日，国内头部科技创新基础设施服务商开源中国完成D轮融资",
-      "tag": "推荐",
-      "reason": ""
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+      "tag": "重点",
+      "reason": "命中兴趣：AI"
     },
     {
       "title": "Expanding AI access for California’s public servants",
@@ -70,14 +78,6 @@
       "source": "OpenAI",
       "url": "https://openai.com/business/customer-stories/intuit",
       "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
-      "tag": "重点",
-      "reason": "命中兴趣：AI"
-    },
-    {
-      "title": "Pillsbury is rethinking access to its collective legal knowledge",
-      "source": "OpenAI",
-      "url": "https://openai.com/business/customer-stories/pillsbury",
-      "summary": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
       "tag": "重点",
       "reason": "命中兴趣：AI"
     }
