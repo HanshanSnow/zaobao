@@ -1,6 +1,22 @@
 {
-  "digest": "早上好 ☀️ 今天是 2026-12-06。以下是为你汇总的早报内容。",
+  "digest": "早上好 ☀️ 今天是 2026-12-07。以下是为你汇总的早报内容。",
   "items": [
+    {
+      "title": "MSRA全新开源Agent框架，一个bash跑赢御三家官方Harness",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/515599.html",
+      "summary": "Agent框架也有苦涩的教训",
+      "tag": "推荐",
+      "reason": ""
+    },
+    {
+      "title": "黄仁勋，硅谷最后的古典CEO，站在二次出局路口",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/515585.html",
+      "summary": "皮衣换成了夹克，没变的是面临的危机。",
+      "tag": "推荐",
+      "reason": ""
+    },
     {
       "title": "DeepSeek爆改成循环Transformer！4张GPU就能循环8轮",
       "source": "量子位",
@@ -24,22 +40,6 @@
       "summary": "1999年，Agent就得有记忆了",
       "tag": "重点",
       "reason": "命中兴趣：AI"
-    },
-    {
-      "title": "刚刚，OpenAI宣称证伪四维光滑庞加莱猜想！",
-      "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/515507.html",
-      "summary": "两条技术路线，寻找四维空间的反例",
-      "tag": "重点",
-      "reason": "命中兴趣：AI"
-    },
-    {
-      "title": "刚刚，奥数金牌正式进入15B模型时代！国产开源，手机就能跑",
-      "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/515458.html",
-      "summary": "MiniCPM5-15B-A2.5B，了解一下~",
-      "tag": "推荐",
-      "reason": ""
     },
     {
       "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
