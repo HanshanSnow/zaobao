@@ -1,45 +1,45 @@
 {
-  "digest": "早上好 ☀️ 今天是 2026-12-07。以下是为你汇总的早报内容。",
+  "digest": "早上好 ☀️ 今天是 2026-12-08。以下是为你汇总的早报内容。",
   "items": [
     {
-      "title": "MSRA全新开源Agent框架，一个bash跑赢御三家官方Harness",
+      "title": "GPT-6.3和Sonnet 5.6双双偷跑！基模狂卷停不下来了",
       "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/515599.html",
-      "summary": "Agent框架也有苦涩的教训",
+      "url": "https://www.qbitai.com/2026/12/515954.html",
+      "summary": "87美元搓出复杂3D大作",
       "tag": "推荐",
       "reason": ""
     },
     {
-      "title": "黄仁勋，硅谷最后的古典CEO，站在二次出局路口",
+      "title": "当算力狂奔，谁来调度数据中心的”算电热冷”？",
       "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/515585.html",
-      "summary": "皮衣换成了夹克，没变的是面临的危机。",
-      "tag": "推荐",
-      "reason": ""
-    },
-    {
-      "title": "DeepSeek爆改成循环Transformer！4张GPU就能循环8轮",
-      "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/515552.html",
-      "summary": "循环放进编码器，真的更有用吗？",
-      "tag": "推荐",
-      "reason": ""
-    },
-    {
-      "title": "Claude预训练loss曲线公开！烧掉的算力远低预期",
-      "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/515539.html",
-      "summary": "Anthropic公开历代Claude训练底牌",
-      "tag": "推荐",
-      "reason": ""
-    },
-    {
-      "title": "上世纪国产Agent论文火了！满篇当今AI热词，武汉理工出品",
-      "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/515519.html",
-      "summary": "1999年，Agent就得有记忆了",
+      "url": "https://www.qbitai.com/2026/12/515936.html",
+      "summary": "光合智能物理 AI 引擎，重构算力基础设施“确定性”",
       "tag": "重点",
       "reason": "命中兴趣：AI"
+    },
+    {
+      "title": "阿里视频合体首作给我看爽了！HappyWan实测准SOTA，LibTV联合首发",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/515917.html",
+      "summary": "45秒直出、70个全模态参考",
+      "tag": "推荐",
+      "reason": ""
+    },
+    {
+      "title": "OmAI正式发布面向物理AI的VLX-Decide决策模型，构建完整端侧通用大脑底座",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/515914.html",
+      "summary": "OmAI联汇正式发布全新端侧原生多模态模型——VLX-Decide",
+      "tag": "重点",
+      "reason": "命中兴趣：AI"
+    },
+    {
+      "title": "比亚迪董事长兼总裁王传福与匈牙利总理毛焦尔·彼得会面，深耕欧洲新能源产业布局",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/515904.html",
+      "summary": "比亚迪将继续加大在匈牙利的投资与运营投入，深化本土产业链合作",
+      "tag": "推荐",
+      "reason": ""
     },
     {
       "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
