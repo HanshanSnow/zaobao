@@ -1,45 +1,69 @@
 {
-  "digest": "早上好 ☀️ 今天是 2026-12-08。以下是为你汇总的早报内容。",
+  "digest": "早上好 ☀️ 今天是 2026-12-09。以下是为你汇总的早报内容。",
   "items": [
     {
-      "title": "GPT-6.3和Sonnet 5.6双双偷跑！基模狂卷停不下来了",
+      "title": "千问创作上线HappyWan，首次生成限时免费",
       "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/515954.html",
-      "summary": "87美元搓出复杂3D大作",
+      "url": "https://www.qbitai.com/2026/12/516091.html",
+      "summary": "千问创作首发上线阿里新一代视频生成大模型HappyWan",
       "tag": "推荐",
       "reason": ""
     },
     {
-      "title": "当算力狂奔，谁来调度数据中心的”算电热冷”？",
+      "title": "全球智算网络跑出杭州黑马！95后团队手握超20万卡智算实战，带智算网络全链路硬核亮相迪拜",
       "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/515936.html",
-      "summary": "光合智能物理 AI 引擎，重构算力基础设施“确定性”",
+      "url": "https://www.qbitai.com/2026/12/516051.html",
+      "summary": "把中国智算实战经验带向全球",
+      "tag": "推荐",
+      "reason": ""
+    },
+    {
+      "title": "打工人免费嘴替！我用网易AI输入神器把打字外包，15秒直出排版",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/516032.html",
+      "summary": "站到人与AI第一次交换意图的入口",
       "tag": "重点",
       "reason": "命中兴趣：AI"
     },
     {
-      "title": "阿里视频合体首作给我看爽了！HappyWan实测准SOTA，LibTV联合首发",
+      "title": "倒计时1天！明天一起MEET2027！",
       "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/515917.html",
-      "summary": "45秒直出、70个全模态参考",
+      "url": "https://www.qbitai.com/2026/12/515992.html",
+      "summary": "就在明天，不见不散！",
       "tag": "推荐",
       "reason": ""
     },
     {
-      "title": "OmAI正式发布面向物理AI的VLX-Decide决策模型，构建完整端侧通用大脑底座",
+      "title": "芯片级抗量子安全底座来了！科技巨头呼吁的密码升级，国内已有公司跑通底层固件",
       "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/515914.html",
-      "summary": "OmAI联汇正式发布全新端侧原生多模态模型——VLX-Decide",
+      "url": "https://www.qbitai.com/2026/12/515980.html",
+      "summary": "守护从终端到边缘的核心数据资产",
+      "tag": "重点",
+      "reason": "命中兴趣：量子"
+    },
+    {
+      "title": "Scaling a coordinated response to critical vulnerabilities",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/vulnerability-response-with-ai",
+      "summary": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
       "tag": "重点",
       "reason": "命中兴趣：AI"
     },
     {
-      "title": "比亚迪董事长兼总裁王传福与匈牙利总理毛焦尔·彼得会面，深耕欧洲新能源产业布局",
-      "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/515904.html",
-      "summary": "比亚迪将继续加大在匈牙利的投资与运营投入，深化本土产业链合作",
-      "tag": "推荐",
-      "reason": ""
+      "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+      "source": "OpenAI",
+      "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+      "summary": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
+      "tag": "重点",
+      "reason": "命中兴趣：AI"
+    },
+    {
+      "title": "Millennium expands access to OpenAI models and expertise",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/millennium-expands-openai-access",
+      "summary": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
+      "tag": "重点",
+      "reason": "命中兴趣：AI"
     },
     {
       "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
@@ -54,30 +78,6 @@
       "source": "OpenAI",
       "url": "https://openai.com/index/expanding-ai-access-california-government",
       "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
-      "tag": "重点",
-      "reason": "命中兴趣：AI"
-    },
-    {
-      "title": "Sierra completes 3 months of work in 2 days with Codex",
-      "source": "OpenAI",
-      "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
-      "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
-      "tag": "重点",
-      "reason": "命中兴趣：AI"
-    },
-    {
-      "title": "How we measure alignment",
-      "source": "OpenAI",
-      "url": "https://openai.com/index/how-we-measure-alignment",
-      "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and whe…",
-      "tag": "推荐",
-      "reason": ""
-    },
-    {
-      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
-      "source": "OpenAI",
-      "url": "https://openai.com/business/customer-stories/intuit",
-      "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
       "tag": "重点",
       "reason": "命中兴趣：AI"
     }
