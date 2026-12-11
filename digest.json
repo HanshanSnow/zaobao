@@ -1,83 +1,83 @@
 {
-  "digest": "早上好 ☀️ 今天是 2026-12-10。以下是为你汇总的早报内容。",
+  "digest": "早上好 ☀️ 今天是 2026-12-11。以下是为你汇总的早报内容。",
   "items": [
     {
-      "title": "国产灵巧手赛道跑出黑马！成立半年，在迪拜爆火！",
+      "title": "21位AI一线大牛在北京分享的年度认知，已被300万人围观",
       "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/516225.html",
-      "summary": "高端腱绳驱动灵巧手，至今仍是一门少数玩家才能做的生意。这也暴露了物理AI竞争的另一面：算法再强，硬件上的功课也省不了。",
+      "url": "https://www.qbitai.com/2026/12/516410.html",
+      "summary": "激辩Agent时代",
       "tag": "重点",
       "reason": "命中兴趣：AI"
     },
     {
-      "title": "抽卡自由了！15秒2K大片仅需2毛，秘塔把AI视频干到1分钱/秒",
+      "title": "突发：黄仁勋年薪被降至1美元，奖金停发，新股票激励也没了",
       "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/516214.html",
-      "summary": "白菜价满血MiniMax H3",
-      "tag": "重点",
-      "reason": "命中兴趣：AI"
-    },
-    {
-      "title": "AI4S升温，传统超算与智算需要深度融合｜太初元碁@MEET2027",
-      "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/516191.html",
-      "summary": "技术闭环始终取决于核心业务场景。",
-      "tag": "重点",
-      "reason": "命中兴趣：AI"
-    },
-    {
-      "title": "暗讽Dario！微软CEO最新长文：光往数据中心塞天才，建不起前沿经济体",
-      "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/516185.html",
-      "summary": "构建智能的前沿，以及用智能去构建的前沿",
+      "url": "https://www.qbitai.com/2026/12/516403.html",
+      "summary": "奖金和新股票也暂停了",
       "tag": "推荐",
       "reason": ""
     },
     {
-      "title": "浙大校友三年2夺NeurIPS最佳论文！英伟达开源模型加冕",
+      "title": "四大榜单登顶！国产触觉灵巧操作模型全栈开源，超越GPT-6 Astra与Fable 5.2",
       "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/516163.html",
-      "summary": "整个11月都焦头烂额的英伟达，在12月迎来了学术界的最高认可。",
+      "url": "https://www.qbitai.com/2026/12/516393.html",
+      "summary": "触觉训练数据暴涨近10倍",
       "tag": "推荐",
       "reason": ""
+    },
+    {
+      "title": "17 年，IF 依然是创新者的主场：极客公园创新大会 2027 现场高光",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/516330.html",
+      "summary": "12 月 5 日-6 日，由极客公园主办的「极客公园创新大会 2027」在北京 798艺术区成功举办",
+      "tag": "推荐",
+      "reason": ""
+    },
+    {
+      "title": "OmAI联汇正式发布VLX-X1 智算模组，完善端侧AI通用大脑底座布局！",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/516326.html",
+      "summary": "Om AI 联汇于今日正式推出端侧多模态智算底座——VLX-X1 智算模组",
+      "tag": "重点",
+      "reason": "命中兴趣：AI"
+    },
+    {
+      "title": "Investing in San Francisco",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/investing-in-san-francisco-housing",
+      "summary": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
+      "tag": "重点",
+      "reason": "命中兴趣：AI"
+    },
+    {
+      "title": "Honoring human rights defenders",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/honoring-human-rights-defenders",
+      "summary": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
+      "tag": "重点",
+      "reason": "命中兴趣：AI"
+    },
+    {
+      "title": "Additional privacy information for Australian users",
+      "source": "OpenAI",
+      "url": "https://openai.com/policies/au-privacy-information",
+      "summary": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
+      "tag": "重点",
+      "reason": "命中兴趣：AI"
+    },
+    {
+      "title": "Reconstructing molecular structures with AI",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+      "summary": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
+      "tag": "重点",
+      "reason": "命中兴趣：AI"
     },
     {
       "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
       "source": "OpenAI",
       "url": "https://openai.com/index/violence-interventions-in-chatgpt",
       "summary": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
-      "tag": "重点",
-      "reason": "命中兴趣：AI"
-    },
-    {
-      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
-      "source": "OpenAI",
-      "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
-      "summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
-      "tag": "重点",
-      "reason": "命中兴趣：AI"
-    },
-    {
-      "title": "How much water and electricity does AI use?",
-      "source": "OpenAI",
-      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
-      "summary": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
-      "tag": "重点",
-      "reason": "命中兴趣：AI"
-    },
-    {
-      "title": "Scaling a coordinated response to critical vulnerabilities",
-      "source": "OpenAI",
-      "url": "https://openai.com/index/vulnerability-response-with-ai",
-      "summary": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
-      "tag": "重点",
-      "reason": "命中兴趣：AI"
-    },
-    {
-      "title": "Perplexity builds and secures AI search with Codex and Daybreak",
-      "source": "OpenAI",
-      "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
-      "summary": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
       "tag": "重点",
       "reason": "命中兴趣：AI"
     }
