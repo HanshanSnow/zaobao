@@ -1,45 +1,61 @@
 {
-  "digest": "早上好 ☀️ 今天是 2026-12-11。以下是为你汇总的早报内容。",
+  "digest": "早上好 ☀️ 今天是 2026-12-12。以下是为你汇总的早报内容。",
   "items": [
     {
-      "title": "21位AI一线大牛在北京分享的年度认知，已被300万人围观",
+      "title": "谷歌新版AlphaFold模型发布，但和DeepMind还是各玩各玩的",
       "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/516410.html",
-      "summary": "激辩Agent时代",
+      "url": "https://www.qbitai.com/2026/12/516661.html",
+      "summary": "两款语音模型，一并放送",
+      "tag": "推荐",
+      "reason": ""
+    },
+    {
+      "title": "刚刚，国产AI视频模型实现24小时直播！1分钟比离线生成1秒还便宜",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/516571.html",
+      "summary": "SenseNova Realita",
       "tag": "重点",
       "reason": "命中兴趣：AI"
     },
     {
-      "title": "突发：黄仁勋年薪被降至1美元，奖金停发，新股票激励也没了",
+      "title": "MiniMax还有高手！内部模型MIM，今起向科研机构分级开放",
       "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/516403.html",
-      "summary": "奖金和新股票也暂停了",
+      "url": "https://www.qbitai.com/2026/12/516558.html",
+      "summary": "“部分前沿研究能力超出预期”",
       "tag": "推荐",
       "reason": ""
     },
     {
-      "title": "四大榜单登顶！国产触觉灵巧操作模型全栈开源，超越GPT-6 Astra与Fable 5.2",
+      "title": "网易有道CEO周枫：2026 年终观察——生产力 AI 的起点",
       "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/516393.html",
-      "summary": "触觉训练数据暴涨近10倍",
-      "tag": "推荐",
-      "reason": ""
-    },
-    {
-      "title": "17 年，IF 依然是创新者的主场：极客公园创新大会 2027 现场高光",
-      "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/516330.html",
-      "summary": "12 月 5 日-6 日，由极客公园主办的「极客公园创新大会 2027」在北京 798艺术区成功举办",
-      "tag": "推荐",
-      "reason": ""
-    },
-    {
-      "title": "OmAI联汇正式发布VLX-X1 智算模组，完善端侧AI通用大脑底座布局！",
-      "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/516326.html",
-      "summary": "Om AI 联汇于今日正式推出端侧多模态智算底座——VLX-X1 智算模组",
+      "url": "https://www.qbitai.com/2026/12/516554.html",
+      "summary": "网易有道CEO周枫在个人公众号发表《2026 年终观察：生产力 AI 的起点》",
       "tag": "重点",
       "reason": "命中兴趣：AI"
+    },
+    {
+      "title": "无问芯穹中标广东联通产互AI+PC项目，以端云协同全栈技术加速端侧智能落地",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/516549.html",
+      "summary": "攻坚整机推理、端云协同与内生安全三道关",
+      "tag": "重点",
+      "reason": "命中兴趣：AI"
+    },
+    {
+      "title": "Introducing GPT‑6.3 Astra",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+      "tag": "推荐",
+      "reason": ""
+    },
+    {
+      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "source": "OpenAI",
+      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before th…",
+      "tag": "推荐",
+      "reason": ""
     },
     {
       "title": "Investing in San Francisco",
@@ -62,22 +78,6 @@
       "source": "OpenAI",
       "url": "https://openai.com/policies/au-privacy-information",
       "summary": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
-      "tag": "重点",
-      "reason": "命中兴趣：AI"
-    },
-    {
-      "title": "Reconstructing molecular structures with AI",
-      "source": "OpenAI",
-      "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
-      "summary": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
-      "tag": "重点",
-      "reason": "命中兴趣：AI"
-    },
-    {
-      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-      "source": "OpenAI",
-      "url": "https://openai.com/index/violence-interventions-in-chatgpt",
-      "summary": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
       "tag": "重点",
       "reason": "命中兴趣：AI"
     }
