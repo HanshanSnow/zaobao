@@ -1,45 +1,45 @@
 {
-  "digest": "早上好 ☀️ 今天是 2026-12-13。以下是为你汇总的早报内容。",
+  "digest": "早上好 ☀️ 今天是 2026-12-14。以下是为你汇总的早报内容。",
   "items": [
     {
-      "title": "Qwen-SVG离大谱，连声音都能Coding了",
+      "title": "2026年度AI十大趋势发布｜量子位智库",
       "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/516721.html",
-      "summary": "纯代码Coding出有声视频",
+      "url": "https://www.qbitai.com/2026/12/516918.html",
+      "summary": "如何组织智能成为关键命题",
+      "tag": "重点",
+      "reason": "命中兴趣：AI, 量子"
+    },
+    {
+      "title": "经典算力撞上“物理墙”，算力的下一场破局必须回到物理底层丨相干科技金贻荣@MEET2027",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/516805.html",
+      "summary": "量子计算将以“双指数规律”增长",
+      "tag": "重点",
+      "reason": "命中兴趣：量子"
+    },
+    {
+      "title": "采用异构混推方案，性价比最高能达到海外主流算力方案的3倍｜商汤大装置宣善明@MEET2027",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/516849.html",
+      "summary": "大模型竞争的主战场上，算力供给的底层逻辑正在发生偏移。",
       "tag": "推荐",
       "reason": ""
     },
     {
-      "title": "通用大模型之外，机器人还需“养成”物理直觉丨酷哇科技MEET2027",
+      "title": "OpenAI证明π与e代数独立，只用21页",
       "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/516713.html",
-      "summary": "机器人必须及时应对变化",
-      "tag": "推荐",
-      "reason": ""
-    },
-    {
-      "title": "听懂，正在成为端侧智能的“第一瓶颈”",
-      "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/516705.html",
-      "summary": "从Token生产到Token应用，家庭AI的价值分水岭在“最后一米”",
+      "url": "https://www.qbitai.com/2026/12/516837.html",
+      "summary": "人类数学史上悬置百年的“世纪之问”，刚刚被OpenAI内部模型一锤定音。",
       "tag": "重点",
       "reason": "命中兴趣：AI"
     },
     {
-      "title": "京东这个Personal Agent，已经进化到替我尽孝了",
+      "title": "昆仑万维方汉：中国短剧正在成为全球第四大视听形态 | MEET2027",
       "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/516677.html",
-      "summary": "把自家生态整闭环了…",
-      "tag": "推荐",
-      "reason": ""
-    },
-    {
-      "title": "谷歌新版AlphaFold模型发布，但和DeepMind还是各玩各玩的",
-      "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/516661.html",
-      "summary": "两款语音模型，一并放送",
-      "tag": "推荐",
-      "reason": ""
+      "url": "https://www.qbitai.com/2026/12/516815.html",
+      "summary": "“AI时代的奈飞正在冉冉升起”",
+      "tag": "重点",
+      "reason": "命中兴趣：AI"
     },
     {
       "title": "Introducing GPT‑6.3 Astra",
