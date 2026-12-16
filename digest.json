@@ -2,44 +2,60 @@
   "digest": "早上好 ☀️ 今天是 2026-12-16。以下是为你汇总的早报内容。",
   "items": [
     {
-      "title": "2万+大学生涌入CANN开源社区搞开发",
+      "title": "国产AI用代码重建了整个卢浮宫，居然还是个Flash模型！",
       "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/517230.html",
-      "summary": "调库侠的尽头是手搓算子",
-      "tag": "推荐",
-      "reason": ""
-    },
-    {
-      "title": "00后占比过半，近九成参赛者是新面孔，B站AI创造公开赛第二赛季涌现年轻创造力",
-      "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/517224.html",
-      "summary": "12月14日，B站「build in bilibili·AI创造公开赛」第二赛季公布首期入围黑马榜。",
+      "url": "https://www.qbitai.com/2026/12/517454.html",
+      "summary": "商汤SenseNova 6.9 Flash",
       "tag": "重点",
       "reason": "命中兴趣：AI"
     },
     {
-      "title": "蚂蚁顾进杰：医疗模型的真正考场不在榜单｜MEET2027",
+      "title": "物理AI撞墙？群核用机器狗+3D高斯爆改数据流水线，硅谷巨头排队上车",
       "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/517194.html",
-      "summary": "“智效比”是模型落地的关键",
+      "url": "https://www.qbitai.com/2026/12/517395.html",
+      "summary": "世界模型不必二选一，群核开始批量生产机器人训练教材。",
+      "tag": "重点",
+      "reason": "命中兴趣：AI"
+    },
+    {
+      "title": "国产超节点，“旗舰”来了！",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/517388.html",
+      "summary": "单柜192卡全互连",
       "tag": "推荐",
       "reason": ""
     },
     {
-      "title": "百曜科技半年内完成四轮融资，启动“登月计划”攻克虚拟细胞三座大山",
+      "title": "阿里发布世界模型HappyOyster 1.5：新增实时文本指令控制，画面1秒响应",
       "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/517193.html",
-      "summary": "2026 年 12 月 14 日，百曜科技宣布完成连续两轮融资",
+      "url": "https://www.qbitai.com/2026/12/517377.html",
+      "summary": "12月15日，阿里巴巴发布新一代世界模型 HappyOyster 1.5（快乐生蚝1.5）。",
       "tag": "推荐",
       "reason": ""
     },
     {
-      "title": "全球最小量产全彩光引擎仅 0.15 cm³，雷鸟创新发布第四代彩色光学系统",
+      "title": "倒反天罡！纯仿真训练效果逼近遥操，整套训练系统开源了",
       "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/517161.html",
-      "summary": "12 月 11 日，全球领先的消费级 AR 品牌雷鸟创新举办「雷鸟 iO 系列技术发布会」，正式发布第四代彩色光学系统。",
+      "url": "https://www.qbitai.com/2026/12/517350.html",
+      "summary": "",
       "tag": "推荐",
       "reason": ""
+    },
+    {
+      "title": "The judgement bubble",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/the-judgement-bubble",
+      "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+      "tag": "重点",
+      "reason": "命中兴趣：AI"
+    },
+    {
+      "title": "Dynamic Weird Machine Programming",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/dynamic-weird-machine-programming",
+      "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previous…",
+      "tag": "重点",
+      "reason": "命中兴趣：AI"
     },
     {
       "title": "AI use is accelerating. So is the gap between companies.",
@@ -50,34 +66,18 @@
       "reason": "命中兴趣：AI"
     },
     {
+      "title": "How Meesho lets AI clear low-risk pull requests",
+      "source": "OpenAI",
+      "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+      "summary": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
+      "tag": "重点",
+      "reason": "命中兴趣：AI"
+    },
+    {
       "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
       "source": "OpenAI",
       "url": "https://openai.com/index/norad-tracks-santa-2026",
       "summary": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday …",
-      "tag": "重点",
-      "reason": "命中兴趣：AI"
-    },
-    {
-      "title": "Meet Skydive",
-      "source": "OpenAI",
-      "url": "https://openai.com/index/meet-skydive",
-      "summary": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
-      "tag": "推荐",
-      "reason": ""
-    },
-    {
-      "title": "Preserving human understanding in the age of superintelligence",
-      "source": "OpenAI",
-      "url": "https://openai.com/index/preserving-human-understanding",
-      "summary": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
-      "tag": "重点",
-      "reason": "命中兴趣：AI"
-    },
-    {
-      "title": "Is insurance the answer?",
-      "source": "OpenAI",
-      "url": "https://openai.com/index/is-insurance-the-answer",
-      "summary": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
       "tag": "重点",
       "reason": "命中兴趣：AI"
     }
