@@ -1,53 +1,61 @@
 {
-  "digest": "早上好 ☀️ 今天是 2026-12-16。以下是为你汇总的早报内容。",
+  "digest": "早上好 ☀️ 今天是 2026-12-17。以下是为你汇总的早报内容。",
   "items": [
     {
-      "title": "国产AI用代码重建了整个卢浮宫，居然还是个Flash模型！",
+      "title": "李连杰，已经在用Seedance 2.6了！",
       "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/517454.html",
-      "summary": "商汤SenseNova 6.9 Flash",
+      "url": "https://www.qbitai.com/2026/12/517567.html",
+      "summary": "用上了5年前的芯片",
+      "tag": "推荐",
+      "reason": ""
+    },
+    {
+      "title": "花钱实测完谷歌Nano Banana 3拆图层：抱歉，这次还是国产更能打",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/517585.html",
+      "summary": "早4个月的RabbitVis：能拆122层，还省一半钱",
+      "tag": "推荐",
+      "reason": ""
+    },
+    {
+      "title": "百曜科技亮出AI虚拟细胞“登月”计划：打造生命科学版EDA",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/517538.html",
+      "summary": "AI虚拟细胞有望成为“Bio-EDA”中的核心仿真和预测引擎之一。",
       "tag": "重点",
       "reason": "命中兴趣：AI"
     },
     {
-      "title": "物理AI撞墙？群核用机器狗+3D高斯爆改数据流水线，硅谷巨头排队上车",
+      "title": "AI迈向持续在线，模思智能发布MOSS-Live 1.1",
       "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/517395.html",
-      "summary": "世界模型不必二选一，群核开始批量生产机器人训练教材。",
+      "url": "https://www.qbitai.com/2026/12/517531.html",
+      "summary": "模思智能MOSS正式发布旗下全双工实时交互系统 MOSS-Live 的全新迭代版本 MOSS-Live 1.1",
       "tag": "重点",
       "reason": "命中兴趣：AI"
     },
     {
-      "title": "国产超节点，“旗舰”来了！",
+      "title": "华为云携手任意门、元汐发布多场景交互AI硬件解决方案",
       "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/517388.html",
-      "summary": "单柜192卡全互连",
-      "tag": "推荐",
-      "reason": ""
+      "url": "https://www.qbitai.com/2026/12/517527.html",
+      "summary": "多场景交互AI硬件解决方案发布",
+      "tag": "重点",
+      "reason": "命中兴趣：AI"
     },
     {
-      "title": "阿里发布世界模型HappyOyster 1.5：新增实时文本指令控制，画面1秒响应",
-      "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/517377.html",
-      "summary": "12月15日，阿里巴巴发布新一代世界模型 HappyOyster 1.5（快乐生蚝1.5）。",
-      "tag": "推荐",
-      "reason": ""
-    },
-    {
-      "title": "倒反天罡！纯仿真训练效果逼近遥操，整套训练系统开源了",
-      "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/517350.html",
-      "summary": "",
-      "tag": "推荐",
-      "reason": ""
-    },
-    {
-      "title": "The judgement bubble",
+      "title": "How Deutsche Telekom turns conversation into connection",
       "source": "OpenAI",
-      "url": "https://openai.com/index/the-judgement-bubble",
-      "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+      "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+      "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innov…",
       "tag": "重点",
       "reason": "命中兴趣：AI"
+    },
+    {
+      "title": "How Brex is testing Daybreak to speed up security reviews",
+      "source": "OpenAI",
+      "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+      "summary": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
+      "tag": "推荐",
+      "reason": ""
     },
     {
       "title": "Dynamic Weird Machine Programming",
@@ -58,26 +66,18 @@
       "reason": "命中兴趣：AI"
     },
     {
+      "title": "The judgement bubble",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/the-judgement-bubble",
+      "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+      "tag": "重点",
+      "reason": "命中兴趣：AI"
+    },
+    {
       "title": "AI use is accelerating. So is the gap between companies.",
       "source": "OpenAI",
       "url": "https://openai.com/index/enterprise-ai-in-2027",
       "summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises…",
-      "tag": "重点",
-      "reason": "命中兴趣：AI"
-    },
-    {
-      "title": "How Meesho lets AI clear low-risk pull requests",
-      "source": "OpenAI",
-      "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
-      "summary": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
-      "tag": "重点",
-      "reason": "命中兴趣：AI"
-    },
-    {
-      "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
-      "source": "OpenAI",
-      "url": "https://openai.com/index/norad-tracks-santa-2026",
-      "summary": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday …",
       "tag": "重点",
       "reason": "命中兴趣：AI"
     }
