@@ -1,43 +1,59 @@
 {
-  "digest": "早上好 ☀️ 今天是 2026-12-17。以下是为你汇总的早报内容。",
+  "digest": "早上好 ☀️ 今天是 2026-12-18。以下是为你汇总的早报内容。",
   "items": [
     {
-      "title": "李连杰，已经在用Seedance 2.6了！",
+      "title": "推理成本不到7分钱！36B国产具身模型刷新榜单，现免费开放API",
       "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/517567.html",
-      "summary": "用上了5年前的芯片",
+      "url": "https://www.qbitai.com/2026/12/517829.html",
+      "summary": "跨本体跨任务零样本泛化",
       "tag": "推荐",
       "reason": ""
     },
     {
-      "title": "花钱实测完谷歌Nano Banana 3拆图层：抱歉，这次还是国产更能打",
+      "title": "还在让AI当打字机？文明奇点照进现实，你的AI也可以自主研究量子物理",
       "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/517585.html",
-      "summary": "早4个月的RabbitVis：能拆122层，还省一半钱",
+      "url": "https://www.qbitai.com/2026/12/517821.html",
+      "summary": "24小时AI自主科研系统，完全开源",
+      "tag": "重点",
+      "reason": "命中兴趣：AI, 量子"
+    },
+    {
+      "title": "DeepSeek开源昇腾推理代码之后，轮到用国产大模型反过来优化国产芯片",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/517805.html",
+      "summary": "国产算力生态迎来新变量",
       "tag": "推荐",
       "reason": ""
     },
     {
-      "title": "百曜科技亮出AI虚拟细胞“登月”计划：打造生命科学版EDA",
+      "title": "迈向物理 AI 时代：威云创达探索空间智能与算力协同新路径",
       "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/517538.html",
-      "summary": "AI虚拟细胞有望成为“Bio-EDA”中的核心仿真和预测引擎之一。",
+      "url": "https://www.qbitai.com/2026/12/517786.html",
+      "summary": "威云创达以空间智能与异构算力底座支撑物理AI落地",
       "tag": "重点",
       "reason": "命中兴趣：AI"
     },
     {
-      "title": "AI迈向持续在线，模思智能发布MOSS-Live 1.1",
+      "title": "AIROB消费级四足机器人Brio首次公开亮相",
       "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/517531.html",
-      "summary": "模思智能MOSS正式发布旗下全双工实时交互系统 MOSS-Live 的全新迭代版本 MOSS-Live 1.1",
+      "url": "https://www.qbitai.com/2026/12/517780.html",
+      "summary": "赛力斯旗下物理AI品牌AIROB的消费级四足机器人——Brio，首次公开亮相",
       "tag": "重点",
       "reason": "命中兴趣：AI"
     },
     {
-      "title": "华为云携手任意门、元汐发布多场景交互AI硬件解决方案",
-      "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/517527.html",
-      "summary": "多场景交互AI硬件解决方案发布",
+      "title": "Global post-election report",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/global-post-election-report",
+      "summary": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
+      "tag": "重点",
+      "reason": "命中兴趣：AI"
+    },
+    {
+      "title": "PerfectTed is making AI everyone’s advantage",
+      "source": "OpenAI",
+      "url": "https://openai.com/business/customer-stories/perfectted",
+      "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
       "tag": "重点",
       "reason": "命中兴趣：AI"
     },
@@ -62,22 +78,6 @@
       "source": "OpenAI",
       "url": "https://openai.com/index/dynamic-weird-machine-programming",
       "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previous…",
-      "tag": "重点",
-      "reason": "命中兴趣：AI"
-    },
-    {
-      "title": "The judgement bubble",
-      "source": "OpenAI",
-      "url": "https://openai.com/index/the-judgement-bubble",
-      "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
-      "tag": "重点",
-      "reason": "命中兴趣：AI"
-    },
-    {
-      "title": "AI use is accelerating. So is the gap between companies.",
-      "source": "OpenAI",
-      "url": "https://openai.com/index/enterprise-ai-in-2027",
-      "summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises…",
       "tag": "重点",
       "reason": "命中兴趣：AI"
     }
