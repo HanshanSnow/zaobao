@@ -1,85 +1,85 @@
 {
-  "digest": "早上好 ☀️ 今天是 2026-12-18。以下是为你汇总的早报内容。",
+  "digest": "早上好 ☀️ 今天是 2026-12-19。以下是为你汇总的早报内容。",
   "items": [
     {
-      "title": "推理成本不到7分钱！36B国产具身模型刷新榜单，现免费开放API",
+      "title": "创造奇迹！腾势Z量产电车纽北圈速第一",
       "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/517829.html",
-      "summary": "跨本体跨任务零样本泛化",
+      "url": "https://www.qbitai.com/2026/12/517984.html",
+      "summary": "腾势Z Racing赛道版在纽北赛道以量产交付规格完成完整圈速挑战，夺得量产电车纽北圈速第一",
       "tag": "推荐",
       "reason": ""
     },
     {
-      "title": "还在让AI当打字机？文明奇点照进现实，你的AI也可以自主研究量子物理",
+      "title": "刚刚，MiniMax发布金融AI「终极考卷」，40位专家联手共创",
       "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/517821.html",
-      "summary": "24小时AI自主科研系统，完全开源",
+      "url": "https://www.qbitai.com/2026/12/517972.html",
+      "summary": "大Bench理论是对的",
       "tag": "重点",
-      "reason": "命中兴趣：AI, 量子"
+      "reason": "命中兴趣：AI"
     },
     {
-      "title": "DeepSeek开源昇腾推理代码之后，轮到用国产大模型反过来优化国产芯片",
+      "title": "两个Meta华人大牛仿真RSI创业，一手机器人《献给爱丽丝》上万点赞",
       "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/517805.html",
-      "summary": "国产算力生态迎来新变量",
+      "url": "https://www.qbitai.com/2026/12/517873.html",
+      "summary": "",
       "tag": "推荐",
       "reason": ""
     },
     {
-      "title": "迈向物理 AI 时代：威云创达探索空间智能与算力协同新路径",
+      "title": "对话陈安妮：搞破产了都要做仿生Agent",
       "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/517786.html",
-      "summary": "威云创达以空间智能与异构算力底座支撑物理AI落地",
-      "tag": "重点",
-      "reason": "命中兴趣：AI"
-    },
-    {
-      "title": "AIROB消费级四足机器人Brio首次公开亮相",
-      "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/517780.html",
-      "summary": "赛力斯旗下物理AI品牌AIROB的消费级四足机器人——Brio，首次公开亮相",
-      "tag": "重点",
-      "reason": "命中兴趣：AI"
-    },
-    {
-      "title": "Global post-election report",
-      "source": "OpenAI",
-      "url": "https://openai.com/index/global-post-election-report",
-      "summary": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
-      "tag": "重点",
-      "reason": "命中兴趣：AI"
-    },
-    {
-      "title": "PerfectTed is making AI everyone’s advantage",
-      "source": "OpenAI",
-      "url": "https://openai.com/business/customer-stories/perfectted",
-      "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
-      "tag": "重点",
-      "reason": "命中兴趣：AI"
-    },
-    {
-      "title": "How Deutsche Telekom turns conversation into connection",
-      "source": "OpenAI",
-      "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
-      "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innov…",
-      "tag": "重点",
-      "reason": "命中兴趣：AI"
-    },
-    {
-      "title": "How Brex is testing Daybreak to speed up security reviews",
-      "source": "OpenAI",
-      "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
-      "summary": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
+      "url": "https://www.qbitai.com/2026/12/517876.html",
+      "summary": "Livo要做仿生大脑。",
       "tag": "推荐",
       "reason": ""
     },
     {
-      "title": "Dynamic Weird Machine Programming",
+      "title": "谷歌Jeff Dean离职内幕曝光，谢尔盖·布林重新掌权",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/517864.html",
+      "summary": "还是算力的问题",
+      "tag": "推荐",
+      "reason": ""
+    },
+    {
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
       "source": "OpenAI",
-      "url": "https://openai.com/index/dynamic-weird-machine-programming",
-      "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previous…",
+      "url": "https://openai.com/index/human-oversight-of-ai-research",
+      "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
       "tag": "重点",
       "reason": "命中兴趣：AI"
+    },
+    {
+      "title": "How we built Intelligent UI in ChatGPT",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/how-we-built-intelligent-ui",
+      "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+      "tag": "重点",
+      "reason": "命中兴趣：AI"
+    },
+    {
+      "title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2",
+      "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+      "tag": "重点",
+      "reason": "命中兴趣：AI"
+    },
+    {
+      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+      "source": "OpenAI",
+      "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+      "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
+      "tag": "重点",
+      "reason": "命中兴趣：AI"
+    },
+    {
+      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+      "source": "OpenAI",
+      "url": "https://openai.com/business/customer-stories/qodo",
+      "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
+      "tag": "推荐",
+      "reason": ""
     }
   ]
 }
