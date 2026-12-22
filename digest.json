@@ -1,85 +1,85 @@
 {
-  "digest": "早上好 ☀️ 今天是 2026-12-21。以下是为你汇总的早报内容。",
+  "digest": "早上好 ☀️ 今天是 2026-12-22。以下是为你汇总的早报内容。",
   "items": [
     {
-      "title": "端侧AI“撞线前夜”已至 | 面壁姚远@MEET2027",
+      "title": "元戎新一代Robotaxi启动示范运营，规模化量产优势加速拓展全球市场",
       "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/518200.html",
-      "summary": "模型与硬件的协同边界，正在被重新定义",
-      "tag": "重点",
-      "reason": "命中兴趣：AI"
-    },
-    {
-      "title": "华为盘古重写三大核心算子！昇腾上最高加速3.5倍，全开源了！",
-      "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/518186.html",
-      "summary": "从算得更少转向硬件代价最小",
+      "url": "https://www.qbitai.com/2026/12/518584.html",
+      "summary": "近日，元戎启行基于量产车辆打造的新一代自动驾驶出租车（Robotaxi）在深圳开启示范运营。",
       "tag": "推荐",
       "reason": ""
     },
     {
-      "title": "乐！AI入侵服务器半路去玩游戏，GPT/Claude/Qwen都翻车",
+      "title": "魏牌混合固液超充电池上车，26.98万元起！自燃报废赔新车",
       "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/518072.html",
-      "summary": "俄罗斯方块专治顶级AI",
-      "tag": "重点",
-      "reason": "命中兴趣：AI"
-    },
-    {
-      "title": "马斯克李飞飞齐刷屏！OpenAI早期捕手神文预警：2027年AI将10倍加速",
-      "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/518024.html",
-      "summary": "按AI使用深度，世界分化为99%的普通聊天用户、1%的AI原生加速者与0.0001%的前沿实验室内部人员",
-      "tag": "重点",
-      "reason": "命中兴趣：AI"
-    },
-    {
-      "title": "多模态大模型如何重塑科学研究？紫东太初给出AI4S新实践｜MEET2027",
-      "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/518027.html",
-      "summary": "科学大模型正在突破人类感知极限",
-      "tag": "重点",
-      "reason": "命中兴趣：AI"
-    },
-    {
-      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-      "source": "OpenAI",
-      "url": "https://openai.com/index/human-oversight-of-ai-research",
-      "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
-      "tag": "重点",
-      "reason": "命中兴趣：AI"
-    },
-    {
-      "title": "How we built Intelligent UI in ChatGPT",
-      "source": "OpenAI",
-      "url": "https://openai.com/index/how-we-built-intelligent-ui",
-      "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
-      "tag": "重点",
-      "reason": "命中兴趣：AI"
-    },
-    {
-      "title": "Introducing GPT-Live-1.2 with full-duplex video",
-      "source": "OpenAI",
-      "url": "https://openai.com/index/introducing-gpt-live-1-2",
-      "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
-      "tag": "重点",
-      "reason": "命中兴趣：AI"
-    },
-    {
-      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
-      "source": "OpenAI",
-      "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
-      "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
-      "tag": "重点",
-      "reason": "命中兴趣：AI"
-    },
-    {
-      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
-      "source": "OpenAI",
-      "url": "https://openai.com/business/customer-stories/qodo",
-      "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
+      "url": "https://www.qbitai.com/2026/12/518576.html",
+      "summary": "座舱和辅助驾驶，各配一套VLA",
       "tag": "推荐",
       "reason": ""
+    },
+    {
+      "title": "Claude 5.6连发两弹！编程双超GPT-6.3 Astra，重夺基模王座",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/518477.html",
+      "summary": "圣诞额度最高翻倍",
+      "tag": "推荐",
+      "reason": ""
+    },
+    {
+      "title": "砸钱买算力不如把AI当员工养！中欧国际工商学院方跃破解企业AI转型难题｜MEET2027",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/518444.html",
+      "summary": "“把AI当外挂换不来生产力”",
+      "tag": "重点",
+      "reason": "命中兴趣：AI"
+    },
+    {
+      "title": "参数砍半能力反升！紫东太初开源4B具身新王，一脑多形真机稳了",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/518393.html",
+      "summary": "聚焦物理世界感知和本体控制",
+      "tag": "推荐",
+      "reason": ""
+    },
+    {
+      "title": "Introducing OpenAI Voyager",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/voyager",
+      "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve pr…",
+      "tag": "重点",
+      "reason": "命中兴趣：AI"
+    },
+    {
+      "title": "GPT-Ada helps physicists make progress on decades-old problems",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/gpt-ada-physics",
+      "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
+      "tag": "推荐",
+      "reason": ""
+    },
+    {
+      "title": "The next generation of game development",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/next-generation-game-development",
+      "summary": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
+      "tag": "重点",
+      "reason": "命中兴趣：AI"
+    },
+    {
+      "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+      "source": "OpenAI",
+      "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+      "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
+      "tag": "推荐",
+      "reason": ""
+    },
+    {
+      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+      "tag": "重点",
+      "reason": "命中兴趣：AI"
     }
   ]
 }
