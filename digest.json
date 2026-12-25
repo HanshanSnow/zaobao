@@ -1,45 +1,61 @@
 {
-  "digest": "早上好 ☀️ 今天是 2026-12-23。以下是为你汇总的早报内容。",
+  "digest": "早上好 ☀️ 今天是 2026-12-25。以下是为你汇总的早报内容。",
   "items": [
     {
-      "title": "奇点已至！刚刚，Claude Code之父发表长文：人类只剩想象力",
+      "title": "OpenAI曝光AI婚礼内幕！写中文情书，办仙侠婚礼，首席科学家也去搂席了",
       "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/518900.html",
-      "summary": "“已经一年没手写代码了”",
-      "tag": "推荐",
-      "reason": ""
-    },
-    {
-      "title": "马斯克再创历史！星舰两级火箭首次完整回收，均可直接复飞",
-      "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/518892.html",
-      "summary": "目标将入轨成本打下99%",
-      "tag": "推荐",
-      "reason": ""
-    },
-    {
-      "title": "教授用Astra突袭博士生课题！伯克利数学系大瓜，“丘成桐都组织800人用AI了”",
-      "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/518871.html",
-      "summary": "允悲！",
+      "url": "https://www.qbitai.com/2026/12/519354.html",
+      "summary": "17个Agent，自己把婚结了、娃养了",
       "tag": "重点",
       "reason": "命中兴趣：AI"
     },
     {
-      "title": "厘清智能发布Litchi World，推动机器人训练环境随任务扩展",
+      "title": "芯、光、屏首次同步升级！海信E8T系列发布，“十年最强影游旗舰”登场",
       "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/518852.html",
-      "summary": "",
+      "url": "https://www.qbitai.com/2026/12/519330.html",
+      "summary": "12月23日，海信举办以“致敬电影&游戏发烧友”为主题的2027年度新品发布会",
       "tag": "推荐",
       "reason": ""
     },
     {
-      "title": "模型决定硬件的时代开始了：一套WALL-B，自变量造出三种机器人",
+      "title": "全球第一！国产AI打破新药结构预测天花板，首选成功率达82%",
       "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/518834.html",
-      "summary": "WALL-B具身通用模型撑起复杂任务",
+      "url": "https://www.qbitai.com/2026/12/519324.html",
+      "summary": "亮出中国版“AI联合科学家”",
+      "tag": "重点",
+      "reason": "命中兴趣：AI"
+    },
+    {
+      "title": "AI4S卷起主观能动性！北大系团队推出科研Personal Agent Fili，一路从论文追踪干到实验台",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/519301.html",
+      "summary": "开源RSI4S-Bench，实测科研Agent递归自我改进",
+      "tag": "重点",
+      "reason": "命中兴趣：AI"
+    },
+    {
+      "title": "马斯克改写Robotaxi游戏规则！特斯拉Cybercab开启个人车主交付",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/519293.html",
+      "summary": "售价20万元一台",
       "tag": "推荐",
       "reason": ""
+    },
+    {
+      "title": "Animating worlds",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/animating-worlds",
+      "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+      "tag": "重点",
+      "reason": "命中兴趣：AI"
+    },
+    {
+      "title": "A Sonnet for Another Machine",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+      "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+      "tag": "重点",
+      "reason": "命中兴趣：AI"
     },
     {
       "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
@@ -64,22 +80,6 @@
       "summary": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
       "tag": "重点",
       "reason": "命中兴趣：AI"
-    },
-    {
-      "title": "Introducing OpenAI Voyager",
-      "source": "OpenAI",
-      "url": "https://openai.com/index/voyager",
-      "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve pr…",
-      "tag": "重点",
-      "reason": "命中兴趣：AI"
-    },
-    {
-      "title": "GPT-Ada helps physicists make progress on decades-old problems",
-      "source": "OpenAI",
-      "url": "https://openai.com/index/gpt-ada-physics",
-      "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
-      "tag": "推荐",
-      "reason": ""
     }
   ]
 }
