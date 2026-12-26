@@ -1,45 +1,45 @@
 {
-  "digest": "早上好 ☀️ 今天是 2026-12-25。以下是为你汇总的早报内容。",
+  "digest": "早上好 ☀️ 今天是 2026-12-26。以下是为你汇总的早报内容。",
   "items": [
     {
-      "title": "OpenAI曝光AI婚礼内幕！写中文情书，办仙侠婚礼，首席科学家也去搂席了",
+      "title": "腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速",
       "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/519354.html",
-      "summary": "17个Agent，自己把婚结了、娃养了",
-      "tag": "重点",
-      "reason": "命中兴趣：AI"
-    },
-    {
-      "title": "芯、光、屏首次同步升级！海信E8T系列发布，“十年最强影游旗舰”登场",
-      "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/519330.html",
-      "summary": "12月23日，海信举办以“致敬电影&游戏发烧友”为主题的2027年度新品发布会",
+      "url": "https://www.qbitai.com/2026/12/519501.html",
+      "summary": "",
       "tag": "推荐",
       "reason": ""
     },
     {
-      "title": "全球第一！国产AI打破新药结构预测天花板，首选成功率达82%",
+      "title": "卡帕西遭Hermes主创怒怼！Anthropic被曝限制员工参与开放AI研究",
       "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/519324.html",
-      "summary": "亮出中国版“AI联合科学家”",
+      "url": "https://www.qbitai.com/2026/12/519486.html",
+      "summary": "Adam之父也差点丢饭碗",
       "tag": "重点",
       "reason": "命中兴趣：AI"
     },
     {
-      "title": "AI4S卷起主观能动性！北大系团队推出科研Personal Agent Fili，一路从论文追踪干到实验台",
+      "title": "谁也没想到，最懂中国企业安全的数字员工，竟被中国联通搞出来了",
       "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/519301.html",
-      "summary": "开源RSI4S-Bench，实测科研Agent递归自我改进",
-      "tag": "重点",
-      "reason": "命中兴趣：AI"
-    },
-    {
-      "title": "马斯克改写Robotaxi游戏规则！特斯拉Cybercab开启个人车主交付",
-      "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/519293.html",
-      "summary": "售价20万元一台",
+      "url": "https://www.qbitai.com/2026/12/519467.html",
+      "summary": "脏数据清洗、网页开发一句话搞定",
       "tag": "推荐",
       "reason": ""
+    },
+    {
+      "title": "罕见，马斯克刚收购了一家德国公司",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/519455.html",
+      "summary": "“需要制造制造机器的机器”",
+      "tag": "推荐",
+      "reason": ""
+    },
+    {
+      "title": "腾讯云AI网关新版本发布，云原生服务治理能力延伸至Agent时代",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/519436.html",
+      "summary": "模型、MCP、Agent三大网关合一",
+      "tag": "重点",
+      "reason": "命中兴趣：AI"
     },
     {
       "title": "Animating worlds",
