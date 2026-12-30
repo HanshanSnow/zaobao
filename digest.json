@@ -1,45 +1,45 @@
 {
-  "digest": "早上好 ☀️ 今天是 2026-12-29。以下是为你汇总的早报内容。",
+  "digest": "早上好 ☀️ 今天是 2026-12-30。以下是为你汇总的早报内容。",
   "items": [
     {
-      "title": "突发！谷歌给Gemini数学能力上锁，碰这三条红线直接拒答",
+      "title": "视频模型新源神来了！Sand.ai开源MAGI-2，放出全套代码权重",
       "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/519945.html",
-      "summary": "巨头集体拉闸",
+      "url": "https://www.qbitai.com/2026/12/520025.html",
+      "summary": "国产算力快速适配",
       "tag": "推荐",
       "reason": ""
     },
     {
-      "title": "openJiuwen JiuwenRouter拿下模型路由双榜第一：在质量不降的前提下实现显著降本",
+      "title": "用iPhone直接开发App，OpenAI新功能把Mac省了",
       "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/519915.html",
-      "summary": "成本节省率最高达66.5%",
+      "url": "https://www.qbitai.com/2026/12/520014.html",
+      "summary": "OpenAI又把编程门槛打下来了！",
+      "tag": "重点",
+      "reason": "命中兴趣：AI"
+    },
+    {
+      "title": "RoboScience机器科学发布Dodopod咚咚包：人人都能创造机器人新玩法，免费开放！",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/519999.html",
+      "summary": "教机器人新本领，只需三步",
       "tag": "推荐",
       "reason": ""
     },
     {
-      "title": "MiniMax公开AI管家Bunny底层架构，一个窗口统筹20项并行任务",
+      "title": "DeepSeek“才华埋昨天”作者拒绝大睡！今年来了好多华为卡，感觉在人类黄金时代",
       "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/519897.html",
-      "summary": "通过一条可以持续数月的主对话，最多同时推进20项独立任务。",
-      "tag": "重点",
-      "reason": "命中兴趣：AI"
+      "url": "https://www.qbitai.com/2026/12/519988.html",
+      "summary": "“Agent一天，地上一年”",
+      "tag": "推荐",
+      "reason": ""
     },
     {
-      "title": "360首次起底“打金”攻击，发布金融行业专项AI安全防护方案",
+      "title": "刚刚，中国第一家年销百万的新势力诞生了",
       "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/519893.html",
-      "summary": "企业发现攻击、判断影响和启动应急处置的时间窗口被大幅压缩。",
-      "tag": "重点",
-      "reason": "命中兴趣：AI"
-    },
-    {
-      "title": "20%任务吃掉80%Token预算！大模型算账指南来了",
-      "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/519889.html",
-      "summary": "Token用量暴涨不等于业务增长。腾讯云《企业级Token治理实践指南》拆解企业AI消耗来源，探讨如何按任务算账、兼顾成本与业务效果。",
-      "tag": "重点",
-      "reason": "命中兴趣：AI"
+      "url": "https://www.qbitai.com/2026/12/519965.html",
+      "summary": "在慢行业里做确定的事",
+      "tag": "推荐",
+      "reason": ""
     },
     {
       "title": "Animating worlds",
