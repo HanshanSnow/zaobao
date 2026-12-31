@@ -1,43 +1,43 @@
 {
-  "digest": "早上好 ☀️ 今天是 2026-12-30。以下是为你汇总的早报内容。",
+  "digest": "早上好 ☀️ 今天是 2026-12-31。以下是为你汇总的早报内容。",
   "items": [
     {
-      "title": "视频模型新源神来了！Sand.ai开源MAGI-2，放出全套代码权重",
+      "title": "这款空间相机抢先打入硅谷供应链，数据荒有解了！",
       "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/520025.html",
-      "summary": "国产算力快速适配",
+      "url": "https://www.qbitai.com/2026/12/520243.html",
+      "summary": "鸡蛋大小，5毫米精度，30米测距不衰减",
       "tag": "推荐",
       "reason": ""
     },
     {
-      "title": "用iPhone直接开发App，OpenAI新功能把Mac省了",
+      "title": "国产GPU高光时刻：这片晶圆，纯国产的！",
       "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/520014.html",
-      "summary": "OpenAI又把编程门槛打下来了！",
-      "tag": "重点",
-      "reason": "命中兴趣：AI"
-    },
-    {
-      "title": "RoboScience机器科学发布Dodopod咚咚包：人人都能创造机器人新玩法，免费开放！",
-      "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/519999.html",
-      "summary": "教机器人新本领，只需三步",
+      "url": "https://www.qbitai.com/2026/12/520127.html",
+      "summary": "10余款新品齐发，开发者突破100万",
       "tag": "推荐",
       "reason": ""
     },
     {
-      "title": "DeepSeek“才华埋昨天”作者拒绝大睡！今年来了好多华为卡，感觉在人类黄金时代",
+      "title": "元点机器人达成全球首个5000台消费级人形机器人量产交付，全球首度开放消费级人形机器人量产工厂",
       "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/519988.html",
-      "summary": "“Agent一天，地上一年”",
+      "url": "https://www.qbitai.com/2026/12/520116.html",
+      "summary": "12 月 29 日，乐享科技旗下元点机器人在苏州举行M1人形机器人5000台量产下线交付仪式",
       "tag": "推荐",
       "reason": ""
     },
     {
-      "title": "刚刚，中国第一家年销百万的新势力诞生了",
+      "title": "高德发布具身仿真平台ABot-Sim 0，打通具身仿真训练全链路，真机补拣货成功率超90%",
       "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/519965.html",
-      "summary": "在慢行业里做确定的事",
+      "url": "https://www.qbitai.com/2026/12/520106.html",
+      "summary": "近日，阿里巴巴旗下高德正式发布具身仿真平台ABot-Sim 0",
+      "tag": "推荐",
+      "reason": ""
+    },
+    {
+      "title": "小米发布Xiaomi-Robotics-2，走向真实世界的通用机器人基座模型",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/520099.html",
+      "summary": "12月30日，小米发布国内首个“真实场景开箱即用”的通用机器人基座模型",
       "tag": "推荐",
       "reason": ""
     },
