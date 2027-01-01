@@ -1,6 +1,22 @@
 {
-  "digest": "早上好 ☀️ 今天是 2026-12-31。以下是为你汇总的早报内容。",
+  "digest": "早上好 ☀️ 今天是 2027-01-01。以下是为你汇总的早报内容。",
   "items": [
+    {
+      "title": "200+任务零样本泛化、89倍效率硬刚GPT-Ada！具身模型“支楞”起来了",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/520277.html",
+      "summary": "",
+      "tag": "推荐",
+      "reason": ""
+    },
+    {
+      "title": "威云创达Day 0支持Sand.ai新一代模型MAGI-2本地部署，加速AI视频创作技术落地",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/520260.html",
+      "summary": "让前沿模型真正服务于生产",
+      "tag": "重点",
+      "reason": "命中兴趣：AI"
+    },
     {
       "title": "这款空间相机抢先打入硅谷供应链，数据荒有解了！",
       "source": "量子位",
@@ -22,22 +38,6 @@
       "source": "量子位",
       "url": "https://www.qbitai.com/2026/12/520116.html",
       "summary": "12 月 29 日，乐享科技旗下元点机器人在苏州举行M1人形机器人5000台量产下线交付仪式",
-      "tag": "推荐",
-      "reason": ""
-    },
-    {
-      "title": "高德发布具身仿真平台ABot-Sim 0，打通具身仿真训练全链路，真机补拣货成功率超90%",
-      "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/520106.html",
-      "summary": "近日，阿里巴巴旗下高德正式发布具身仿真平台ABot-Sim 0",
-      "tag": "推荐",
-      "reason": ""
-    },
-    {
-      "title": "小米发布Xiaomi-Robotics-2，走向真实世界的通用机器人基座模型",
-      "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/520099.html",
-      "summary": "12月30日，小米发布国内首个“真实场景开箱即用”的通用机器人基座模型",
       "tag": "推荐",
       "reason": ""
     },
